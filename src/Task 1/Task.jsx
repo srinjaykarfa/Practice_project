@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import "./Task.css";
+import "./task.css";
 
 const Task = () => {
   const [count, setCount] = useState(0);
